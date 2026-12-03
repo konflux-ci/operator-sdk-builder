@@ -11,8 +11,9 @@ roles:
     - fix
     - retro
     - prioritize
-create_issues:
-    allow_targets:
-        repos:
-            - konflux-ci/operator-sdk-builder
-            - fullsend-ai/fullsend
+tracker:
+    github:
+        allowed_targets:
+            repos:
+                - konflux-ci/operator-sdk-builder
+                - fullsend-ai/fullsend
